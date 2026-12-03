@@ -3,6 +3,7 @@ Site da disciplina de Sistemas Distribuídos e de Tempo Real
 
 - [Tutoriais da turma](tutoriais/README.md)
 - BIND 9: [duas máquinas](tutoriais/dns/bind9/README.md) ou [um computador](tutoriais/dns/bind9/laboratorio-local.md).
+- [Laboratório RabbitMQ](./laboratorio-rabbitmq/README.md)
 
 As diretrizes abaixo orientam a preparação e a entrega dos tutoriais.
 
